@@ -1,0 +1,15 @@
+name: topo
+seed: 20261122
+data:
+  dir: data
+  excluded: configs/excluded.txt
+train:
+  epochs: 80
+  batch: 16
+  lr: 2.0e-3
+  eval_every: 4
+evaluate:
+  samples: 120
+active:
+  candidates: 10000-11999
+  pick: 500
