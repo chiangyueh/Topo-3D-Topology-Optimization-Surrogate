@@ -1,0 +1,34 @@
+146 floating
+579 disconnected
+1220 disconnected
+1630 floating
+2064 disconnected
+2226 disconnected
+2271 floating
+2331 disconnected
+3119 floating
+3504 disconnected
+3667 disconnected floating
+3824 disconnected
+3862 disconnected
+4035 disconnected
+4271 disconnected
+4513 disconnected
+4917 disconnected
+5006 disconnected
+5065 disconnected
+5229 floating
+5913 disconnected
+6220 disconnected
+6438 disconnected
+6507 disconnected
+6713 disconnected
+7129 disconnected
+8051 disconnected
+8071 disconnected
+8560 disconnected
+8720 disconnected
+8895 disconnected
+9056 disconnected
+9178 disconnected floating
+9501 disconnected

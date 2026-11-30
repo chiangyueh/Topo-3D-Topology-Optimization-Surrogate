@@ -1,0 +1,5 @@
+torch==2.15.0
+numpy==2.5.3
+scipy==1.18.1
+pyamg==5.4.1
+pyyaml==6.0.3
