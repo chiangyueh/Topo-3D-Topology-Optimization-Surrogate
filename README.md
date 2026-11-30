@@ -42,3 +42,19 @@ python -m topo generate --ids data/hard_ids.txt --workers 4
 python -m topo train --out runs/hard
 ```
 
+## Experimental Results
+
+Compliance is evaluated using FEM on 60 test samples, with high-resolution SIMP as the reference.
+
+| Method | Time per Sample | Median Compliance Ratio ↓ | Within 10% ↑ | Over 2× Compliance ↓ |
+|---|---:|---:|---:|---:|
+| High-resolution SIMP | ~75 s | 1.000 | 100% | 0% |
+| Low-resolution SIMP | ~5 s | 1.090 | 52% | 10% |
+| Low-resolution SIMP + 3D U-Net | ~5 s | **1.017** | **93%** | **0%** |
+
+Measured on a single CPU core, 3D U-Net inference takes less than one second. Compared with high-resolution SIMP, the surrogate approach achieves approximately 15× speedup with only a 1.7% increase in median compliance.
+
+
+<p align="center">
+  <img src="example/comparison.png" width="800">
+</p>
