@@ -34,3 +34,11 @@ python -m topo train --out runs/base
 python -m topo evaluate --model weights/topo.pt
 ```
 
+## Active Learning
+
+```
+python -m topo select
+python -m topo generate --ids data/hard_ids.txt --workers 4
+python -m topo train --out runs/hard
+```
+
