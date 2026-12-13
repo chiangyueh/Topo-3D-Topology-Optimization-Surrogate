@@ -56,5 +56,5 @@ Measured on a single CPU core, 3D U-Net inference takes less than one second. Co
 
 
 <p align="center">
-  <img src="example/comparison.png" width="800">
+  <img src="examples/comparison.png" width="800">
 </p>
